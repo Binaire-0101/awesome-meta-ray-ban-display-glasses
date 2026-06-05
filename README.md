@@ -51,6 +51,10 @@
 
 # App Hubs & Stores
 
+## MBRD - Store
+
+An open-source MIT license store for on-screen use - can be used for extending your mobile/desktop web store to the MBRD!
+
 ## Herald — Independent App Hub
 
 A full launcher + catalog system for Meta Ray-Ban Display glasses with installable apps and a personalized launcher.
