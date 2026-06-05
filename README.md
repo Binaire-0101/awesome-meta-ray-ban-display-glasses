@@ -55,11 +55,13 @@
 
 An open-source MIT license store for on-screen use - can be used for extending your mobile/desktop web store to the MBRD!
 
+https://github.com/Binaire-0101/MRBD-Store
+
 ## Herald — Independent App Hub
 
 A full launcher + catalog system for Meta Ray-Ban Display glasses with installable apps and a personalized launcher.
 
-🌐 https://herald.ascents.gg/
+https://herald.ascents.gg/
 
 ### Includes
 
