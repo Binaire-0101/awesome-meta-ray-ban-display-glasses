@@ -123,6 +123,21 @@ Custom smart-home dashboard designed for the 600×600 display.
 
 ---
 
+## DisplayList
+
+Free list app for Meta Ray-Ban Display glasses. Make grocery, packing and to-do lists on your phone or the web, check them off with a pinch on the glasses, and add items by voice with Meta AI.
+
+🌐 https://displaylist.fun/?utm_source=github
+
+### Features
+
+* Lists sync between the glasses, the web, and iPhone and Android apps with home screen widgets
+* Works offline in the store and syncs when you're back
+* Meta AI voice tools: "add eggs" with a list open
+* Eleven languages
+
+---
+
 # Games
 
 ## Shockwave
